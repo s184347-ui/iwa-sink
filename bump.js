@@ -26,7 +26,7 @@ try {
     const v = tag.ref.replace('refs/tags/v', '');
     return {
       version: v,
-      src: `https://github.com/PUT-YOUR-GITHUB-USERNAME-HERE/iwa-sink/releases/download/v${v}/iwa-sink.swbn`,
+      src: `https://github.com/s184347-ui/iwa-sink/releases/download/v${v}/iwa-sink.swbn`,
     };
   });
 } catch (e) {
